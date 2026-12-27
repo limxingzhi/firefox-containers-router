@@ -1,6 +1,7 @@
 {
   "name": "firefox-containers-router",
   "type": "module",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "dev": "bun --watch src/index.ts",
     "build": "bun build src/index.ts --target=bun --outdir=dist",
@@ -8,11 +9,11 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.13",
-    "hono": "^5.0.3"
+    "@hono/node-server": "^2.2.0",
+    "hono": "^5.0.6"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
