@@ -1,11 +1,11 @@
 {
   "name": "firefox-containers-router",
   "type": "module",
-  "packageManager": "bun@1.5.0",
+  "packageManager": "bun@1.5.1",
   "scripts": {
     "dev": "bun --watch src/index.ts",
-    "build": "bun build src/index.ts --target=bun --outdir=dist",
-    "start": "npx bun dist/index.js",
+    "build": "bun compile src/index.ts --outfile dist/index",
+    "start": "./dist/index",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
